@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FIZK4YOU PANEL</title>
+
+<style>
+body{
+margin:0;
+background:#0d0a1f;
+font-family:Arial,sans-serif;
+color:white;
+}
+
+.container{
+padding:15px;
+max-width:420px;
+margin:auto;
+}
+
+.profile{
+background:linear-gradient(90deg,#6a00ff,#b100ff);
+border-radius:20px;
+padding:15px;
+box-shadow:0 0 20px #a100ff;
+}
+
+.profile h2{
+margin:0;
+}
+
+.banner{
+margin-top:15px;
+height:180px;
+border-radius:20px;
+background:linear-gradient(135deg,#28004d,#7200ca);
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:25px;
+font-weight:bold;
+box-shadow:0 0 15px #a100ff;
+}
+
+.buttons{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+margin-top:15px;
+}
+
+.btn{
+background:#7a00ff;
+padding:15px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 0 10px #a100ff;
+cursor:pointer;
+}
+
+.menu{
+margin-top:15px;
+}
+
+.item{
+background:#5d00b5;
+padding:15px;
+margin-bottom:10px;
+border-radius:12px;
+}
+
+.music-btn{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#a100ff;
+color:white;
+border:none;
+padding:12px 18px;
+border-radius:12px;
+cursor:pointer;
+box-shadow:0 0 15px #a100ff;
+font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="profile">
+<h2>FIZK4YOU</h2>
+<p>PARTNER</p>
+</div>
+
+<div class="banner">
+FIZK4YOU PANEL
+</div>
+
+<div class="buttons">
+<div class="btn">Contact</div>
+<div class="btn">Group</div>
+</div>
+
+<div class="menu">
+<div class="item">Menu 1</div>
+<div class="item">Menu 2</div>
+<div class="item">Menu 3</div>
+<div class="item">Menu 4</div>
+<div class="item">Menu 5</div>
+</div>
+
+</div>
+
+<!-- Audio -->
+<audio id="music" autoplay loop>
+<source src="https://files.catbox.moe/9x7m4w.mp4" type="audio/mp4">
+</audio>
+
+<!-- Tombol Play -->
+<button class="music-btn" onclick="document.getElementById('music').play()">
+🎵 Play Music
+</button>
+
+<script>
+window.addEventListener("load", () => {
+const music = document.getElementById("music");
+
+music.play().catch(() => {
+console.log("Autoplay diblokir browser");
+});
+});
+</script>
+
+</body>
+</html>
